@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+*.sqlite3
+staticfiles/
+media/
+
+# Firebase
+firebase-credentials.json
+google-services.json
+
+# Flutter
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+*.ipr
+*.iws
+.idea/
+*.apk
+*.aab
+
+# General
+.DS_Store
+*.log
+node_modules/
